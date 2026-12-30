@@ -1,0 +1,31 @@
+{
+  "name": "llm-proxy",
+  "version": "0.1.0",
+  "description": "Cross-platform CLI companion for Clash Verge Rev / Mihomo with verified, pinned, anti-ban routing for Antigravity, Codex, and Claude Code.",
+  "type": "module",
+  "bin": {
+    "llm-proxy": "./dist/cli.js",
+    "llmp": "./dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "picocolors": "^1.1.1",
+    "undici": "^7.4.0",
+    "yaml": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}
